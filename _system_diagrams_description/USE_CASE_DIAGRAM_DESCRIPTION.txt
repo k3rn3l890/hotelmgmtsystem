@@ -1,0 +1,63 @@
+EVITA HOTEL BOOKING SYSTEM - USE CASE DIAGRAM DESCRIPTION (3000 chars)
+
+The Evita Hotel Booking System involves three primary actors: Guests, Hotel Administrators, and the System, with supporting actors including Payment Gateways, Email Services, and Analytics Services.
+
+GUESTS (Primary Actor):
+- Register Account: Provide personal info (name, email, phone, address)
+- Login: Authenticate with email/password
+- Search Rooms: Filter by dates, guests, price, amenities, availability
+- View Room Details: See descriptions, images, pricing, availability
+- Book Room: Select dates, guests, special requests with real-time availability check
+- Make Payment: Use Visa, MasterCard, MoMo Pay, Google Pay, Apple Pay
+- View Bookings: Access booking history and current reservations
+- Modify Booking: Change dates, guests, requests (subject to policies)
+- Cancel Booking: Cancel within timeframe for refunds
+- Leave Review: Rate and review completed stays
+- Update Profile: Modify personal details and preferences
+- View Hotel Info: Access hotel details, amenities, location
+
+ADMINISTRATORS (Primary Actor):
+- Login to Dashboard: Access with role-based credentials
+- View Analytics: Revenue metrics, booking stats, occupancy rates
+- Manage Rooms: Add, edit, remove rooms with details and pricing
+- Upload Room Images: Manage room photos with captions
+- View Bookings: See all reservations with guest and payment details
+- Manage Guests: View profiles, history, contact information
+- Generate Reports: Financial, booking, satisfaction, occupancy reports
+- Configure Settings: Hotel info, policies, payment gateways, email templates
+- Monitor System: Performance, logs, maintenance tasks
+- Manage Users: Create admin accounts, reset passwords, set permissions
+- Moderate Reviews: Approve/reject guest reviews
+- Analyze Data: Guest behavior insights and business intelligence
+
+SYSTEM (Primary Actor):
+- Validate Inputs: Email formats, dates, payment data
+- Check Availability: Real-time room availability verification
+- Generate Confirmations: Unique codes and automated emails
+- Process Payments: Secure gateway transactions
+- Maintain Audit Trails: User actions and system events
+- Optimize Images: Compress and store uploaded photos
+- Generate Reports: Daily/weekly/monthly summaries
+- Manage Security: Authentication, sessions, access control
+- Perform Backups: Database and file system backups
+- Monitor Performance: Error detection and alerts
+- Send Notifications: Email confirmations and updates
+- Enforce Business Rules: Cancellation policies, booking restrictions
+- Manage Cache: Performance optimization
+- Handle File Uploads: Validate and store securely
+- Generate Security Tokens: Session and API access
+- Validate Data: Sanitize inputs and prevent vulnerabilities
+
+SUPPORTING ACTORS:
+- Payment Gateways: Process financial transactions
+- Email Services: Handle communications
+- Analytics Services: Business intelligence
+- File Storage: Manage uploaded content
+- Database Services: Persistent data storage
+
+USE CASE RELATIONSHIPS:
+- Include: "Book Room" includes "Check Availability" and "Process Payment"
+- Extend: "Modify Booking" extends "View Booking"
+- Generalization: "Generate Reports" generalizes to specific report types
+
+Each use case includes preconditions, postconditions, and main flows ensuring data integrity, security, and privacy throughout execution. 

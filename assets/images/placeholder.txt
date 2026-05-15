@@ -1,0 +1,37 @@
+# Image Placeholder Directory
+
+This directory should contain the following images for the hotel booking system:
+
+## Required Images:
+
+### Hero Section
+- hero-bg.jpg (1920x1080) - Main hero background image
+
+### Room Images
+- default-room.jpg (800x600) - Default room image placeholder
+- rooms/standard-1.jpg to standard-5.jpg - Standard room images
+- rooms/deluxe-1.jpg to deluxe-5.jpg - Deluxe room images  
+- rooms/executive-1.jpg to executive-3.jpg - Executive suite images
+- rooms/presidential-1.jpg - Presidential suite image
+
+### Hotel Images
+- hotel-exterior.jpg - Hotel exterior view
+- hotel-lobby.jpg - Hotel lobby
+- hotel-restaurant.jpg - Restaurant area
+- hotel-pool.jpg - Swimming pool
+- hotel-spa.jpg - Spa facilities
+
+## Image Specifications:
+- Format: JPG or PNG
+- Room images: 800x600px minimum
+- Hero image: 1920x1080px
+- Optimize for web (compress to reduce file size)
+- Use descriptive filenames
+
+## Note:
+For demo purposes, you can use placeholder images from:
+- Unsplash.com
+- Pexels.com  
+- Pixabay.com
+
+Make sure to use royalty-free images for commercial use.

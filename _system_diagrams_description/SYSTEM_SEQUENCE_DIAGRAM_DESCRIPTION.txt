@@ -1,0 +1,15 @@
+Evita Hotel Booking System - Sequence Diagram Description
+
+The Evita Hotel Booking System operates through a series of complex interactions between multiple actors and system components, following specific temporal sequences that ensure data integrity and user experience. The system involves several key actors including Guests, Administrators, Payment Gateways, Email Services, and the Core System itself.
+
+A typical booking sequence begins when a Guest accesses the system through a web browser, initiating a session with the Authentication Module. The Guest then searches for available rooms by providing check-in and check-out dates, guest count, and preferences. The Search Module queries the Database to retrieve room availability, applying filters based on date ranges, room categories, and pricing. The system responds with filtered results, displaying room details, images, and pricing information.
+
+When a Guest selects a room and proceeds to booking, the system validates room availability in real-time through the Availability Checker, which communicates with the Database to confirm the room is still available for the requested dates. Upon confirmation, the Booking Module creates a new booking record, generating a unique booking ID and updating the room's availability status. The system then redirects the Guest to the Payment Gateway, where payment information is securely processed. The Payment Gateway validates the transaction and returns a success or failure response to the system.
+
+Upon successful payment, the Payment Module updates the booking status and triggers the Email Service to send confirmation emails to the Guest. The Email Service generates personalized confirmation messages with booking details, confirmation codes, and hotel information. Simultaneously, the Notification Module sends alerts to Administrators about new bookings, and the Analytics Module updates booking statistics and revenue metrics.
+
+For administrative operations, Administrators log into the Admin Dashboard, which authenticates their credentials through the Authentication Module. They can view booking reports, manage room inventory, and handle guest communications. The Report Generator queries the Database for booking data, guest information, and financial records, compiling comprehensive reports for administrative review.
+
+The system also handles automated processes such as daily backups, where the Backup Service communicates with the Database to create data snapshots, and the Email Service sends backup confirmation notifications to Administrators. Error handling sequences involve the Error Logger capturing system exceptions and the Notification Module alerting Administrators about critical issues.
+
+All interactions follow strict security protocols, with the Security Module validating user permissions, encrypting sensitive data, and maintaining audit trails of all system activities. The sequence diagram should illustrate these temporal relationships, showing the order of operations, message exchanges, and system responses that enable seamless hotel booking and management operations. 

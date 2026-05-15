@@ -1,0 +1,21 @@
+Evita Hotel Booking System - Data Flow Diagram (DFD) Description
+
+The Evita Hotel Booking System processes data through multiple interconnected flows that transform raw inputs into meaningful outputs for hotel management and guest services. The system handles various data sources, processes, storage mechanisms, and destinations to maintain operational efficiency and data integrity.
+
+External entities that interact with the system include Guests, Administrators, Payment Gateways, Email Services, and External Analytics Services. These entities serve as both data sources and destinations, providing input data and receiving processed information.
+
+Data flows originate from Guest interactions, where personal information (name, email, phone, address) flows into the Registration Process, which validates and encrypts the data before storing it in the Guest Database. Search queries from guests flow into the Room Search Process, which retrieves availability data from the Room Database and filters results based on criteria like dates, price, and amenities.
+
+Booking requests flow through the Booking Validation Process, which checks room availability in real-time by querying the Booking Database and Room Database simultaneously. Upon validation, booking data flows to the Payment Processing System, which communicates with external Payment Gateways to process financial transactions. Payment confirmation data flows back to update the Booking Database and triggers the Confirmation Email Process.
+
+Administrative data flows include login credentials flowing to the Authentication Process, which validates against the Administrator Database. Management requests flow to various administrative processes: Room Management Process handles room data updates, Report Generation Process queries multiple databases to compile analytics, and Guest Management Process handles guest information updates.
+
+The system maintains several data stores: Guest Database stores user profiles and authentication data, Room Database contains room details and availability status, Booking Database tracks reservations and payment status, Payment Database records transaction details, Review Database stores guest feedback, and Image Database manages room photographs.
+
+Data transformations occur through processes like the Analytics Engine, which aggregates booking data to generate revenue reports and occupancy statistics. The Notification System processes event data to generate automated emails and alerts. The Security Module encrypts sensitive data and maintains audit trails of all system activities.
+
+Data flows to external destinations include confirmation emails sent to guests, payment confirmations sent to payment gateways, backup data sent to external storage services, and analytics reports sent to external business intelligence platforms. The system also exports data to external email services for marketing communications and customer support.
+
+Error handling flows route exception data to the Error Logging Process, which stores error information in the System Log Database and triggers alert notifications to administrators. Performance monitoring data flows through the Monitoring Process to track system health and generate performance reports.
+
+All data flows are secured through encryption, authentication, and authorization processes that ensure data privacy and system security. The data flow diagram should illustrate these interconnected processes, showing how information moves through the system from external sources to internal processes, storage mechanisms, and final destinations. 

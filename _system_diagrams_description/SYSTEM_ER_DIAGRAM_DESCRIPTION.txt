@@ -1,0 +1,34 @@
+Evita Hotel Booking System - Entity-Relationship (ER) Diagram Description
+
+The Evita Hotel Booking System database is structured around several core entities that model real-world hotel operations and guest interactions. The database design follows normalization principles and establishes clear relationships between entities to maintain data integrity and support complex queries.
+
+Primary entities include:
+
+GUESTS entity contains guest information with attributes: guest_id (Primary Key), first_name, last_name, email (Unique), phone, address, password_hash, registration_date, and status. The email attribute serves as a unique identifier for login purposes, while the password_hash stores encrypted authentication credentials.
+
+ROOMS entity represents hotel accommodations with attributes: room_id (Primary Key), room_number (Unique), category, price_per_night, amenities, status (Available/Maintenance/Occupied), description, and created_date. The room_number ensures each room has a unique identifier within the hotel.
+
+BOOKINGS entity captures reservation details with attributes: booking_id (Primary Key), guest_id (Foreign Key referencing GUESTS), room_id (Foreign Key referencing ROOMS), check_in_date, check_out_date, guest_count, total_amount, booking_status (Confirmed/Pending/Cancelled), special_requests, booking_date, and confirmation_code (Unique).
+
+PAYMENTS entity handles financial transactions with attributes: payment_id (Primary Key), booking_id (Foreign Key referencing BOOKINGS), amount, payment_method (Visa/MasterCard/MoMo/GooglePay/ApplePay), transaction_status (Pending/Completed/Failed), transaction_date, gateway_reference, and receipt_url.
+
+ADMINISTRATORS entity manages system users with attributes: admin_id (Primary Key), username (Unique), email (Unique), password_hash, role (Super_Admin/Manager/Staff), created_date, last_login, and status (Active/Inactive).
+
+REVIEWS entity stores guest feedback with attributes: review_id (Primary Key), guest_id (Foreign Key referencing GUESTS), room_id (Foreign Key referencing ROOMS), rating (1-5), comment, review_date, status (Approved/Pending/Rejected), and helpful_votes.
+
+ROOM_IMAGES entity manages room photographs with attributes: image_id (Primary Key), room_id (Foreign Key referencing ROOMS), file_path, caption, upload_date, display_order, and status (Active/Inactive).
+
+NOTIFICATIONS entity handles system messages with attributes: notification_id (Primary Key), recipient_id, recipient_type (Guest/Admin), notification_type, subject, content, sent_date, read_status, and priority_level.
+
+REPORTS entity stores analytics data with attributes: report_id (Primary Key), report_type, generated_by (Foreign Key referencing ADMINISTRATORS), generation_date, report_data (JSON), file_path, and status.
+
+Key relationships include:
+- GUESTS (1) to BOOKINGS (Many): One guest can make multiple bookings
+- ROOMS (1) to BOOKINGS (Many): One room can have multiple bookings over time
+- BOOKINGS (1) to PAYMENTS (1): Each booking has exactly one payment
+- GUESTS (1) to REVIEWS (Many): One guest can leave multiple reviews
+- ROOMS (1) to REVIEWS (Many): One room can receive multiple reviews
+- ROOMS (1) to ROOM_IMAGES (Many): One room can have multiple images
+- ADMINISTRATORS (1) to REPORTS (Many): One admin can generate multiple reports
+
+The database enforces referential integrity through foreign key constraints, ensuring data consistency across related entities. Composite keys and indexes optimize query performance for common operations like room availability searches and booking history retrieval. 
